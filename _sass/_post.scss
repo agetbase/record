@@ -31,7 +31,8 @@
     font-size: 17px;
     line-height: 1.8;
     margin: 0 0 20px 0;
-    word-break: break-all;
+    word-break: keep-all;
+    overflow-wrap: break-word;
     font-family: $source;
     font-weight: 400;
 
@@ -604,6 +605,8 @@ video {
   }
 
   button {
+    appearance: none;
+    -webkit-appearance: none;
     font-family: $source;
     cursor: pointer;
   }
@@ -669,6 +672,8 @@ video {
 }
 
 .ui-demo-btn {
+  appearance: none;
+  -webkit-appearance: none;
   display: inline-flex;
   align-items: center;
   border: 0;
