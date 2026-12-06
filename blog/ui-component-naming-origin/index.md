@@ -397,44 +397,4 @@ Badge 컴포넌트는 정보 표시 목적이 크고, Chip 컴포넌트는 선�
 
 본 글을 읽은 모든 이들이 내용에 대해서 평생 잊어버릴 것 같지 않다. 차주 팀원들과 식사할 때 안주거리로 사용해 봐야지 :3
 
-<br />
-
-## 참고
-
-- [사내 디자인 시스템 (Vapor UI)](https://vapor-ui.goorm.io/){:target="\_blank"}
-- [MUI Components](https://mui.com/material-ui/all-components/){:target="\_blank"}
-- [Material Design 3](https://m3.material.io/components){:target="\_blank"}
-- [shadcn](https://ui.shadcn.com/docs/components){:target="\_blank"}
-- [Google Fonts](https://fonts.google.com/icons){:target="\_blank"}
-- [Heinrich Merté, <i>The Fairy Tales of the Brothers Grimm</i>, 1881](https://wheatonwood.com/wp-content/uploads/2024/02/1881-breadcrumbs-of-hansel-gretel-from-the-fairy-tales-of-the-brothers-grim-1881-heirich-merte.jpeg){:target="\_blank"}
-- [MUI Breadcrumbs](https://mui.com/material-ui/react-breadcrumbs/){:target="\_blank"}
-- [shadcn Breadcrumb](https://ui.shadcn.com/docs/components/breadcrumb){:target="\_blank"}
-- [Vapor UI Breadcrumb](https://vapor-ui.goorm.io/docs/components/breadcrumb){:target="\_blank"}
-- [Windows Messenger, Coordinating Toast Pop-ups](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/winmessenger/im-toast-ovw){:target="\_blank"}
-- [Android Toasts](https://developer.android.com/guide/topics/ui/notifiers/toasts){:target="\_blank"}
-- [shadcn Sonner (Toast)](https://ui.shadcn.com/docs/components/sonner){:target="\_blank"}
-- [Vapor UI Toast](https://vapor-ui.goorm.io/docs/components){:target="\_blank"}
-- [Qz10, <i>Poker chips</i>, 2006. Public domain](https://commons.wikimedia.org/wiki/File:Poker_chips.jpg){:target="\_blank"}
-- [Material Design 3 Chips](https://m3.material.io/components/chips/overview){:target="\_blank"}
-- [MUI Chip](https://mui.com/material-ui/react-chip/){:target="\_blank"}
-- [Unknown photographer, <i>Refreshment stand in New York City</i>, 1932. Public domain](https://commons.wikimedia.org/wiki/File:Refreshment_stand_in_New_York_City_where_pineapple_and_orange_nectar_drinks_are_sold_for_5_cents,_07-1932_-_NARA_-_541881.jpg){:target="\_blank"}
-- [Material Design 3 Snackbar](https://m3.material.io/components/snackbar/overview){:target="\_blank"}
-- [MUI Snackbar](https://mui.com/material-ui/react-snackbar/){:target="\_blank"}
-- [MDN Radio](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/radio){:target="\_blank"}
-- [MUI Radio](https://mui.com/material-ui/react-radio-button/){:target="\_blank"}
-- [shadcn Radio Group](https://ui.shadcn.com/docs/components/radio-group){:target="\_blank"}
-- [Vapor UI Radio](https://vapor-ui.goorm.io/docs/components){:target="\_blank"}
-- [Material Design 3 Radio buttons](https://m3.material.io/components/radio-button/overview){:target="\_blank"}
-- [MUI Accordion](https://mui.com/material-ui/react-accordion/){:target="\_blank"}
-- [shadcn Accordion](https://ui.shadcn.com/docs/components/accordion){:target="\_blank"}
-- [Bootstrap Accordion](https://getbootstrap.com/docs/5.3/components/accordion/){:target="\_blank"}
-- [Carousel at night](https://pin.it/5UViSXCtl){:target="\_blank"}
-- [shadcn Carousel](https://ui.shadcn.com/docs/components/carousel){:target="\_blank"}
-- [Material Design 3 Carousel](https://m3.material.io/components/carousel/overview){:target="\_blank"}
-- [MUI Skeleton](https://mui.com/material-ui/react-skeleton/){:target="\_blank"}
-- [shadcn Skeleton](https://ui.shadcn.com/docs/components/skeleton){:target="\_blank"}
-- [Vapor UI Skeleton](https://vapor-ui.goorm.io/docs/components/skeleton){:target="\_blank"}
-- [Google Fonts menu](https://fonts.google.com/icons?icon.query=menu){:target="\_blank"}
-- [MUI Menu](https://mui.com/material-ui/react-menu/){:target="\_blank"}
-
 <script src="{{ '/assets/js/ui-naming-demo.js' | relative_url }}?v=18"></script>
